@@ -47,8 +47,8 @@ An end-to-end Machine Learning web application that classifies messages and emai
 Want to run this project on your local machine? Follow these steps:
 
 **1. Clone the repository**
-`git clone https://github.com/yourusername/your-repo-name.git`
-`cd your-repo-name`
+`git clone https://github.com/HMBadgujar/Spam-classifier.git`
+`cd Spam-classifier`
 
 **2. Create a virtual environment (optional but recommended)**
 `python -m venv venv`
